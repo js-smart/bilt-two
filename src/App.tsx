@@ -8,9 +8,6 @@ export default function App() {
 
   const fee = housing * feeRate;
   const biltCashEarned = monthlySpend * cashBackRate;
-  const housingCovered = biltCashEarned / feeRate;
-  const feeAvoided = Math.min(fee, biltCashEarned);
-  const extraCash = Math.max(0, biltCashEarned - fee);
 
   return (
     <div className="min-h-screen w-full bg-gradient-to-br from-slate-50 to-slate-100 flex flex-col items-center justify-center p-6">
